@@ -1,5 +1,5 @@
 context:
-  version: "0.1.0"
+  version: "0.2.0"
 
 package:
   name: d2-widget
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/d2_widget/d2_widget-${{ version }}.tar.gz
-  sha256: 9b0bf80eedbf5cdf67f65c4753c77991c6fb93039210d4786e5d1e4b35d42bd4
+  sha256: 94564102cd58ab68051d22e9849f9e44c23663870254fcfa33cbea89fc39c7fb
 
 build:
   noarch: python
